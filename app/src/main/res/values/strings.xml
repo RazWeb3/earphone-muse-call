@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Earphone Muse Call</string>
+    <string name="accessibility_description">Right after you long-press your earphone button, this service taps the "Start voice call" button on the Muse assistant screen for you. It never looks at any screen outside the Muse app, and it does not collect or send any data.</string>
+    <string name="relay_calling">Calling Muse…</string>
+    <string name="intro">Long-press your earphones and a Muse voice call starts, even with the screen off. No need to take out your phone.</string>
+    <string name="setup_title">Setup checklist</string>
+    <string name="step1">1. Muse app installed</string>
+    <string name="step2">2. Muse is the default assistant</string>
+    <string name="step2_hint">This lets a long-press reach Muse. Use the button below and choose Muse as the digital assistant app.</string>
+    <string name="step3">3. Long-press goes to this app</string>
+    <string name="step3_hint">Long-press your earphones and tap this app to launch it once. Long-press again, and when this app is shown at the top, tap Always. Tapping Always while another app is on top fixes that app instead.</string>
+    <string name="step4">4. Accessibility service is on</string>
+    <string name="step4_hint">It taps Start voice call once, right after a long-press. Use the button below: Installed apps, this app, turn it on, then tap Allow in the dialog.</string>
+    <string name="step5">5. Optional: use it while locked</string>
+    <string name="step5_hint">Settings, Security &amp; privacy, More security &amp; privacy, Extend Unlock, Trusted devices: add your earphones. Without this, a locked phone asks you to unlock first.</string>
+    <string name="done">Done</string>
+    <string name="not_done">Not yet</string>
+    <string name="open_default_apps">Open default apps settings</string>
+    <string name="open_accessibility">Open accessibility settings</string>
+    <string name="open_security">Open security settings</string>
+    <string name="keep_screen_on">Keep the screen on during the call</string>
+    <string name="keep_screen_on_hint">Off: the screen lights up briefly to start, then turns off again.</string>
+    <string name="test_call">Test: start a call now</string>
+    <string name="disclosure_title">About the accessibility service</string>
+    <string name="disclosure">This app uses an accessibility service for one purpose only: within 15 seconds after an earphone long-press, it finds the "Start voice call" button on the Muse assistant screen and taps it once. It does not read other apps\' screens, and it does not collect, store, or send any personal data. This app is not affiliated with Meta. Muse is a trademark of Meta.</string>
+    <string name="footer">by Convly</string>
+    <string name="setup_sub">Setup is one-time only. Go in order, from the top.</string>
+    <string name="step1_hint">The conversation itself happens in the Muse app. Install it first if it is missing.</string>
+    <string name="optional">Optional</string>
+    <string name="consent_agree">Agree and open settings</string>
+    <string name="consent_cancel">Cancel</string>
+</resources>

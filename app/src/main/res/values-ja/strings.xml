@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">イヤホンMuseコール</string>
+    <string name="accessibility_description">イヤホン長押し直後だけ、Museアシスト画面の「音声通話を開始」ボタンを自動で押します。Museアプリ以外の画面は見ず、データの収集・送信はしません。</string>
+    <string name="relay_calling">Museを呼んでいます…</string>
+    <string name="intro">イヤホンを長押しすると、画面オフでもMuseの音声通話が始まります。スマホを出す必要はありません。</string>
+    <string name="setup_title">設定チェックリスト</string>
+    <string name="step1">1. Museアプリが入っている</string>
+    <string name="step2">2. Museがデフォルトアシスタント</string>
+    <string name="step2_hint">長押しでMuseが呼ばれるための設定です。下のボタンから、デジタルアシスタントアプリで「Muse」を選んでください。</string>
+    <string name="step3">3. 長押しの宛先がこのアプリ</string>
+    <string name="step3_hint">イヤホンを長押しし、このアプリをタップして一度起動させます。もう一度長押しして、このアプリが上に表示された状態で「常時」を押してください。別のアプリが上のまま「常時」を押すと、そちらが固定されてしまいます。</string>
+    <string name="step4">4. ユーザー補助がオン</string>
+    <string name="step4_hint">長押し直後にMuseの「音声通話を開始」を1回押すためです。下のボタンから、インストール済みアプリ→このアプリ→オン、許可ダイアログで「許可」を押してください。</string>
+    <string name="step5">5.（任意）ロック中でも使える</string>
+    <string name="step5_hint">設定→セキュリティとプライバシー→その他のセキュリティとプライバシー→Extend Unlock→信頼できるデバイスにイヤホンを追加します。ない場合は、ロック中は解除を求められます。</string>
+    <string name="done">完了</string>
+    <string name="not_done">未設定</string>
+    <string name="open_default_apps">デフォルトのアプリ設定を開く</string>
+    <string name="open_accessibility">ユーザー補助の設定を開く</string>
+    <string name="open_security">セキュリティ設定を開く</string>
+    <string name="keep_screen_on">通話中も画面を点けたままにする</string>
+    <string name="keep_screen_on_hint">オフ：起動の瞬間だけ点いて、通話開始後に消えます。</string>
+    <string name="test_call">テスト：今すぐ通話を開始</string>
+    <string name="disclosure_title">ユーザー補助の用途について</string>
+    <string name="disclosure">このアプリは、イヤホン長押しから15秒以内にMuseアシスト画面の「音声通話を開始」ボタンを1回押すためだけにユーザー補助を使います。他のアプリの画面は読まず、個人データの収集・保存・送信はしません。本アプリはMetaとは関係ありません。MuseはMetaの商標です。</string>
+    <string name="footer">by Convly</string>
+    <string name="setup_sub">設定は初回だけです。上から順に進めてください。</string>
+    <string name="step1_hint">会話そのものはMuseアプリが行います。入っていない場合は先にインストールしてください。</string>
+    <string name="optional">任意</string>
+    <string name="consent_agree">同意して設定を開く</string>
+    <string name="consent_cancel">キャンセル</string>
+</resources>
