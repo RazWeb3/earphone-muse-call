@@ -23,7 +23,7 @@ mkdir -p "$OUT/res" "$OUT/gen" "$OUT/classes" "$OUT/dex" "$OUT/test-classes"
   org.junit.runner.JUnitCore jp.convly.earphonemuse.IntentSpecTest jp.convly.earphonemuse.CallButtonMatcherTest jp.convly.earphonemuse.RelayPrefsTest
 
 # リソース（手動リンク用にpackage属性入りのmanifestを生成。AGPビルドでは不要）
-sed 's|<manifest xmlns:android=|<manifest package="jp.convly.earphonemuse" android:versionCode="10" android:versionName="1.0.0" xmlns:android=|' \
+sed 's|<manifest xmlns:android=|<manifest package="jp.convly.earphonemuse" android:versionCode="11" android:versionName="1.0.1" xmlns:android=|' \
   app/src/main/AndroidManifest.xml > "$OUT/AndroidManifest.xml"
 "$BT/aapt2" compile --dir app/src/main/res -o "$OUT/res/res.zip"
 "$BT/aapt2" link -o "$OUT/app-unsigned.apk" -I "$AJAR" \

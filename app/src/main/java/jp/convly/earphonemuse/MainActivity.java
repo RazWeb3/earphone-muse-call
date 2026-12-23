@@ -5,6 +5,7 @@ import android.app.AlertDialog;
 import android.content.ComponentName;
 import android.content.Intent;
 import android.content.pm.PackageManager;
+import android.net.Uri;
 import android.os.Bundle;
 import android.provider.Settings;
 import android.widget.Switch;
@@ -36,12 +37,23 @@ public class MainActivity extends Activity {
                 Settings.ACTION_SECURITY_SETTINGS));
         findViewById(R.id.btnTest).setOnClickListener(v ->
                 startActivity(new Intent(this, RelayActivity.class)));
+        findViewById(R.id.btnGuide).setOnClickListener(v -> openUrl(R.string.url_guide));
+        findViewById(R.id.btnPrivacy).setOnClickListener(v -> openUrl(R.string.url_privacy));
+        findViewById(R.id.btnTerms).setOnClickListener(v -> openUrl(R.string.url_terms));
     }
 
     @Override
     protected void onResume() {
         super.onResume();
         refreshStatus();
+    }
+
+    private void openUrl(int urlRes) {
+        try {
+            startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(getString(urlRes))));
+        } catch (Exception e) {
+            // ブラウザがない端末では何もしない
+        }
     }
 
     private void openSettings(String action) {

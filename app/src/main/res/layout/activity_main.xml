@@ -82,7 +82,18 @@
             android:layout_marginTop="24dp" android:text="@string/disclosure_title" android:textStyle="bold" />
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
             android:text="@string/disclosure" android:textSize="13sp" />
+        <Button android:id="@+id/btnGuide" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:text="@string/link_guide" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="8dp" android:gravity="center" android:orientation="horizontal">
+            <TextView android:id="@+id/btnPrivacy" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:padding="8dp" android:text="@string/link_privacy" android:textSize="13sp" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="｜" android:textSize="13sp" />
+            <TextView android:id="@+id/btnTerms" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:padding="8dp" android:text="@string/link_terms" android:textSize="13sp" />
+        </LinearLayout>
         <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
-            android:layout_marginTop="16dp" android:gravity="center" android:text="@string/footer" />
+            android:layout_marginTop="8dp" android:gravity="center" android:text="@string/footer" />
     </LinearLayout>
 </ScrollView>

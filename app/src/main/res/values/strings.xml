@@ -8,11 +8,11 @@
     <string name="step2">2. Muse is the default assistant</string>
     <string name="step2_hint">This lets a long-press reach Muse. Use the button below and choose Muse as the digital assistant app.</string>
     <string name="step3">3. Long-press goes to this app</string>
-    <string name="step3_hint">Long-press your earphones and tap this app to launch it once. Long-press again, and when this app is shown at the top, tap Always. Tapping Always while another app is on top fixes that app instead.</string>
+    <string name="step3_hint">Long-press your earphones and tap Earphone Muse Call to launch it once. Long-press again, and when Earphone Muse Call is shown at the top, tap Always. Tapping Always while another app is on top fixes that app instead. If your phone shows no "Always" option, choose "Earphone Muse Call" under "Open with" and check "Do not show this message again".</string>
     <string name="step4">4. Accessibility service is on</string>
-    <string name="step4_hint">It taps Start voice call once, right after a long-press. Use the button below: Installed apps, this app, turn it on, then tap Allow in the dialog.</string>
+    <string name="step4_hint">It taps Start voice call once, right after a long-press. Use the button below: Installed apps, Earphone Muse Call, turn it on, then tap Allow in the dialog. It may be shown as Downloaded apps instead of Installed apps.</string>
     <string name="step5">5. Optional: use it while locked</string>
-    <string name="step5_hint">Settings, Security &amp; privacy, More security &amp; privacy, Extend Unlock, Trusted devices: add your earphones. Without this, a locked phone asks you to unlock first.</string>
+    <string name="step5_hint">Settings, Security &amp; privacy, More security &amp; privacy, Extend Unlock, Trusted devices: add your earphones. On some phones this setting may not exist, or the Bluetooth devices you can register may be limited. In that case you will need to unlock the phone.</string>
     <string name="done">Done</string>
     <string name="not_done">Not yet</string>
     <string name="open_default_apps">Open default apps settings</string>
@@ -23,6 +23,12 @@
     <string name="test_call">Test: start a call now</string>
     <string name="disclosure_title">About the accessibility service</string>
     <string name="disclosure">This app uses an accessibility service for one purpose only: within 15 seconds after an earphone long-press, it finds the "Start voice call" button on the Muse assistant screen and taps it once. It does not read other apps\' screens, and it does not collect, store, or send any personal data. This app is not affiliated with Meta. Muse is a trademark of Meta.</string>
+    <string name="link_guide">Setup guide and FAQ</string>
+    <string name="link_privacy">Privacy policy</string>
+    <string name="link_terms">Terms of use</string>
+    <string name="url_guide">https://convly.jp/earphone-muse/en/</string>
+    <string name="url_privacy">https://convly.jp/earphone-muse/en/privacy/</string>
+    <string name="url_terms">https://convly.jp/earphone-muse/en/terms/</string>
     <string name="footer">by Convly</string>
     <string name="setup_sub">Setup is one-time only. Go in order, from the top.</string>
     <string name="step1_hint">The conversation itself happens in the Muse app. Install it first if it is missing.</string>
